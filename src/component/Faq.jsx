@@ -9,7 +9,7 @@ const Faq = () => {
         {data.map(({ question, answer }, index) => (
           <div key={index}>
             <button
-              className="flex justify-between gap-5 py-1.5 cursor-pointer my-5"
+              className="flex w-full justify-between gap-5 py-1.5 cursor-pointer my-5"
               onClick={() => toggle(index)}
               aria-expanded={openIndex === index}
             >
